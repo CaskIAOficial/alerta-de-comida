@@ -1,6 +1,6 @@
 # Alerta de comida
 
-Mod de Minecraft **1.21.1 (Fabric)**, solo cliente. Si te faltan **2 corazones enteros** (4 puntos de vida) y tu vida **no se esta recuperando sola**, sale arriba en el centro de la pantalla, pegado al borde, un **circulo rojo parpadeante** que dice **COME QUE TE MUERES**. Se dibuja por encima de todo (HUD, inventario, chat y menus).
+Mod de Minecraft **1.21.1 (Fabric)**, solo cliente. Si te faltan **2 corazones enteros o mas** (4 puntos de vida) y tu vida **no se esta recuperando sola**, sale arriba en el centro de la pantalla, pegado al borde, un **boton rojo alargado y parpadeante** (estilo boton de Minecraft) que dice **COME QUE TE MUERES**. Se dibuja por encima de todo (HUD, inventario, chat y menus).
 
 ## Cuando salta
 
