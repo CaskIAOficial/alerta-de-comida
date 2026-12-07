@@ -6,8 +6,10 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.network.ClientPlayerEntity;
 
 public class AlertaComidaMod implements ClientModInitializer {
-	/** 2 corazones enteros = 4 puntos de vida. */
-	private static final float FALTA_MINIMA = 4.0f;
+	/** Corazones que te quedan o menos para que salte la alerta (cambia este numero y recompila). */
+	private static final int CORAZONES_ALERTA = 3;
+	/** Cada corazon son 2 puntos de vida: 3 corazones = 6.0. */
+	private static final float VIDA_ALERTA = CORAZONES_ALERTA * 2.0f;
 	/** Ticks sin subir vida para decir que no se recupera solo (15 s; la regeneracion natural cura cada 4 s o menos). */
 	private static final int TICKS_SIN_CURAR = 300;
 
@@ -30,14 +32,14 @@ public class AlertaComidaMod implements ClientModInitializer {
 			return;
 		}
 		float vida = p.getHealth();
-		float falta = p.getMaxHealth() - vida;
-		if (falta < FALTA_MINIMA || ultimaVida < 0f || vida > ultimaVida) {
+		boolean baja = vida <= VIDA_ALERTA;
+		if (!baja || ultimaVida < 0f || vida > ultimaVida) {
 			ticksSinCurar = 0;
 		} else {
 			ticksSinCurar++;
 		}
 		ultimaVida = vida;
-		alerta = falta >= FALTA_MINIMA && ticksSinCurar >= TICKS_SIN_CURAR;
+		alerta = baja && ticksSinCurar >= TICKS_SIN_CURAR;
 	}
 
 	public static boolean hayAlerta() {
