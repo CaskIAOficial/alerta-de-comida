@@ -5,7 +5,7 @@ Mod de Minecraft **1.21.1 (Fabric)**, solo cliente. Si te faltan **2 corazones e
 ## Cuando salta
 
 - Te faltan 2 corazones o mas, **y**
-- llevas 10 segundos sin subir nada de vida (la regeneracion natural cura cada 4 s o menos, asi que si no cura es que tienes hambre).
+- llevas 15 segundos sin subir nada de vida (la regeneracion natural cura cada 4 s o menos, asi que si no cura es que tienes hambre).
 
 Se quita solo en cuanto vuelves a curarte o te faltan menos de 2 corazones. No sale en creativo ni espectador.
 

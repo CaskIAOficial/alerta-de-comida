@@ -8,8 +8,8 @@ import net.minecraft.client.network.ClientPlayerEntity;
 public class AlertaComidaMod implements ClientModInitializer {
 	/** 2 corazones enteros = 4 puntos de vida. */
 	private static final float FALTA_MINIMA = 4.0f;
-	/** Ticks sin subir vida para decir que no se recupera solo (10 s; la regeneracion natural cura cada 4 s o menos). */
-	private static final int TICKS_SIN_CURAR = 200;
+	/** Ticks sin subir vida para decir que no se recupera solo (15 s; la regeneracion natural cura cada 4 s o menos). */
+	private static final int TICKS_SIN_CURAR = 300;
 
 	private static float ultimaVida = -1f;
 	private static int ticksSinCurar = 0;
